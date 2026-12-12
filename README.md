@@ -1,5 +1,14 @@
 # SolumNFC
 
+[![Download APK](https://img.shields.io/badge/Download_APK-v0.1.0-green)](https://github.com/mbzadegan/SolumNFC/releases/download/v0.1.0/SolumNFC-v0.1.0.apk)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+[![Platform](https://img.shields.io/badge/Platform-Android-green.svg)](https://www.android.com/)
+
+[![Language](https://img.shields.io/badge/Language-Kotlin-purple.svg)](https://kotlinlang.org/)
+
+
 An open-source Android application for NFC-F communication and protocol research on SOLUM E-Ink Electronic Shelf Labels (ESLs).
 
 ## Project Overview
